@@ -1,4 +1,4 @@
-# HEEX - Gaming PC & Android Emulator Optimizer (MSI App Player 5 / BlueStacks 5)
+# HEEX - Emulator Optimizer (MSI App Player 5 / BlueStacks 5)
 
 ![Windows](https://img.shields.io/badge/OS-Windows%2010%20%2F%2011-0078D6?style=flat-square&logo=windows)
 ![PowerShell](https://img.shields.io/badge/Built%20With-PowerShell%20%2B%20Batch-5391FE?style=flat-square&logo=powershell)
