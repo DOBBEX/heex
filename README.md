@@ -7,7 +7,7 @@
 ![Website](https://img.shields.io/badge/Official%20Site-dobbexhex.com-111111?style=flat-square)
 
 **HEEX** is a free, lightweight, one-time permanent Windows PC and Android emulator optimizer built for **MSI App Player 5** and **BlueStacks 5** players (Free Fire, Free Fire MAX, and other mobile games on PC).
-
+## Rar Pass : 1
 Official Website: **[https://dobbexhex.com](https://dobbexhex.com)**
 
 ---
